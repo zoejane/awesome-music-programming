@@ -65,6 +65,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 
 ## Web-Based Music Tools
 
+- [Audio Visualizer Online](https://audiovisualizeronline.com) - Browser-local Web Audio API and WebCodecs audio visualizer with 15 modes and local MP4, WebM, PNG, and vector SVG export (zero uploads)
 - [Hydra](https://hydra.ojack.xyz) - Web-based live coding visuals synced with audio
 - [Orca](https://hundredrabbits.itch.io/orca) - Live coding tool using grid-based interface
 - [Strudel](https://strudel.cc) - Live coding patterns using JavaScript and WebAudio
