@@ -16,6 +16,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 ## Audio Processing & Synthesis
 
 - [Aubio](https://aubio.org) - Audio analysis library for pitch tracking, onset detection and tempo estimation
+- [Classic Guitar Pedal Circuits](https://github.com/0xDrummer/classic-pedal-circuits) - CC-BY 4.0 open dataset of 72 canonical analog guitar effect topologies (CSV/JSON) for virtual analog DSP modeling and MIR research
 - [Csound](https://csound.com) - Battle-tested sound and music computing system
 - [Essentia](https://essentia.upf.edu) - Comprehensive C++/Python library for audio and music analysis
 - [FluidSynth](https://www.fluidsynth.org) - Real-time software synthesizer based on the SoundFont standard
