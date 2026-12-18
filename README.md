@@ -65,6 +65,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 
 ## Web-Based Music Tools
 
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free browser-based 8-track WebAudio synthesizer, drum machine, chord sketchpad, and DAW MIDI exporter with zero signup
 - [Hydra](https://hydra.ojack.xyz) - Web-based live coding visuals synced with audio
 - [Orca](https://hundredrabbits.itch.io/orca) - Live coding tool using grid-based interface
 - [Strudel](https://strudel.cc) - Live coding patterns using JavaScript and WebAudio
