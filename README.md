@@ -23,6 +23,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 - [librosa](https://librosa.org/) - Python library for analyzing and manipulating music/audio data
 - [Pedalboard](https://github.com/spotify/pedalboard) - Spotify's Python library for audio effects and processing
 - [pyo](https://github.com/belangeo/pyo) - Python DSP toolkit for sound synthesis/effects
+- [stem-split-qa](https://github.com/vocalremover-one/stem-split-qa) - Zero-dependency Python + FFmpeg CLI for auditing 4-stem audio separation quality, lag-aligned null tests, and clipping-safe WAV mixing
 - [VCV Rack](https://vcvrack.com) - Open-source virtual modular synthesizer with a huge plugin ecosystem
 
 ## Computer-Aided Composition
