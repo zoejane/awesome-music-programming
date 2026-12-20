@@ -71,6 +71,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 - [Tone.js](https://tonejs.github.io) - Web Audio framework for interactive music in the browser
 - [Topos](https://topos.live) - Web-based live coding environment with MIDI/WebAudio
 - [VexFlow](https://www.vexflow.com) - JavaScript library for rendering music notation in the browser
+- [PitchShiftLab](https://pitchshiftlab.com/) - Browser-local WebAssembly pitch, key, 432 Hz, and BPM studio built on Signalsmith Stretch AudioWorklet and Web Workers
 - [Web Audio Studio](https://app.webaudio.studio) - A real-time visualizer for Web Audio API graphs generated from code
 
 ---
