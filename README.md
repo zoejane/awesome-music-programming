@@ -22,6 +22,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 - [Hydrogen](https://github.com/hydrogen-music/hydrogen) - Advanced drum machine for pattern-based drum programming
 - [librosa](https://librosa.org/) - Python library for analyzing and manipulating music/audio data
 - [Pedalboard](https://github.com/spotify/pedalboard) - Spotify's Python library for audio effects and processing
+- [Producer CLI](https://github.com/AceDataCloud/ProducerCli) - Python CLI for scripting vocal and instrument stem extraction and retrieving the original audio task through a metered API
 - [pyo](https://github.com/belangeo/pyo) - Python DSP toolkit for sound synthesis/effects
 - [VCV Rack](https://vcvrack.com) - Open-source virtual modular synthesizer with a huge plugin ecosystem
 
