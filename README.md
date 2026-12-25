@@ -58,6 +58,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 
 ## Music Programming Libraries
 
+- [chord-diagram-svg](https://github.com/N4rsha/chord-diagram-svg) - Zero-dependency JavaScript library for SVG chord boxes, 12-TET fretboards, piano voicings, and ChordPro/Nashville sheets
 - [JUCE](https://juce.com) - Industry-standard C++ framework for audio applications and plugins
 - [Mido](https://github.com/mido/mido) - Python library for working with MIDI messages and files
 - [mutwo](https://github.com/mutwo-org/mutwo) - Python library for time-based music structures
