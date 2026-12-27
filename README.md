@@ -65,6 +65,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 
 ## Web-Based Music Tools
 
+- [FastMP3toMIDI](https://fastmp3tomidi.com/midi-converters/suno-to-midi/) - Browser-local Suno AI and MP3/WAV to MIDI converter with interactive piano roll, chord/melody extraction, and zero server upload
 - [Hydra](https://hydra.ojack.xyz) - Web-based live coding visuals synced with audio
 - [Orca](https://hundredrabbits.itch.io/orca) - Live coding tool using grid-based interface
 - [Strudel](https://strudel.cc) - Live coding patterns using JavaScript and WebAudio
