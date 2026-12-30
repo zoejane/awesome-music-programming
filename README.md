@@ -59,6 +59,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 ## Music Programming Libraries
 
 - [JUCE](https://juce.com) - Industry-standard C++ framework for audio applications and plugins
+- [Metronome Core](https://github.com/musicadept/metronome-core) - C++ metronome engine with a C API and a WebAssembly build that places beats by counting audio samples
 - [Mido](https://github.com/mido/mido) - Python library for working with MIDI messages and files
 - [mutwo](https://github.com/mutwo-org/mutwo) - Python library for time-based music structures
 - [pretty_midi](https://github.com/craffel/pretty-midi) - Python library for MIDI data manipulation and analysis
