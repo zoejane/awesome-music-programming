@@ -43,6 +43,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 - [LatentScore](https://github.com/prabal-rje/latentscore) - Simple text to ambient music in Python without GPU.
 - [Stable Audio](https://www.stableaudio.com/) - AI music generation with high quality and control
 - [Suno](https://suno.com) - AI-powered platform for generating complete songs with vocals and instruments
+- [SunoPull AI Music Humanizer](https://sunopull.com/ai-music-humanizer) - Browser-based post-production suite for cleaning high-frequency shimmer in AI-generated vocals, normalizing loudness to -14 LUFS, and rendering beat-synced visualizers
 - [Udio](https://udio.com) - AI-powered music creation with instrument and vocal synthesis
 
 ## Music Programming Languages & Environments
