@@ -44,6 +44,7 @@ A carefully curated collection of tools, languages, and libraries for music prog
 - [Stable Audio](https://www.stableaudio.com/) - AI music generation with high quality and control
 - [Suno](https://suno.com) - AI-powered platform for generating complete songs with vocals and instruments
 - [Udio](https://udio.com) - AI-powered music creation with instrument and vocal synthesis
+- [vibe-embed](https://huggingface.co/Divi19/vibe-embed) - Apache-2.0 CPU-friendly Int8 ONNX model for multilingual text-to-music vibe retrieval trained on Creative Commons music
 
 ## Music Programming Languages & Environments
 
